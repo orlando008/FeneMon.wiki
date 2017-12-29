@@ -1,0 +1,1 @@
+A gym is a place where fighters battle each other using their FeneMon.  Each gym has one special fighter called a boss.  The boss in charge of the other fighters in the gym.  Gyms have a total of 15 zones.  The zones of the gym may or may not be unlocked.  Only unlocked zones of the gym can house a fighter.  Gyms are associated with one type.
