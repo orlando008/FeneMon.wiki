@@ -1,0 +1,1 @@
+A fighter is somebody who trains and fights other fighters using his/her FeneMon.
