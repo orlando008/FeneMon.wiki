@@ -1,0 +1,1 @@
+A FeneMon is a monster who has 6 stats.  It is owned by a fighter.  The FeneMon receives bonuses from his owner and the gym he is fighting in.  The FeneMon has only one type.
