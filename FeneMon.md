@@ -1,4 +1,4 @@
-A FeneMon is a monster who has 6 [stats](Mon-Stats).  It is owned by a fighter.  The FeneMon receives bonuses from his owner and the gym he is fighting in.  The FeneMon has only one type.
+A FeneMon is a monster who has 6 [stats](Mon-Stats).  It is owned by a [fighter](Fighter).  The FeneMon receives bonuses from his owner and the gym he is fighting in.  The FeneMon has only one type.
 
 Mons are spawned at level 1.  They have a random name and type.  They receive an initial pool of 12 stat points which are randomly distributed.  Each stat must have at least one point, other than that there are no restrictions.  A mon's effective health is 5 * (2 * HP stat).  So the minimum health points for a level 1 mon is 7.  Whenever a mon levels up, they receive 2 new stat points which are distributed based on the personality of their owner.
 
