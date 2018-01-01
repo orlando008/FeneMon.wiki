@@ -1,7 +1,7 @@
 A Sanctioned Match is a FeneMon battle that occurs between two gyms.  It occurs on a weekly basis.
 
-A Sanctioned Match happens in this order for away matches:
-1. User places Fighters in a gym zone where enemy fighters are waiting. (one fighter per zone only)
+A Sanctioned Match happens in this order:
+1. Gym owners place Fighters in their initial gym zones. (one fighter per zone only)
 1. Battle simulations occur on the first FeneMon in each fighters inventory.
 1. Results of the first Mon battle is reported.
 1. The Home Team has the opportunity to swap fighters between gym zones.
