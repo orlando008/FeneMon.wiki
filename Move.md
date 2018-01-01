@@ -6,17 +6,12 @@ Priority 1 moves will always execute before Priority 2 moves, regardless of mon 
 If a priority 1 move is generated, it's power level must be lowered to compensate for its extra speed.
 Power level and accuracy rating will be compensatory as well.  If a move is generated with 50% accuracy (the lowest possible accuracy rating), it's power level should be increased to compensate.
 
-**Priority**
-1 or 2
+**Priority** - 1 or 2
 
-**Accuracy Rating**
-Between 50% and 100%
+**Accuracy Rating** - Between 50% and 100%
 
-**Power Level**
-Between 10 and 100
+**Power Level** - Between 10 and 100
 
-**Type**
-One of the 15 types
+**Type** - One of the 15 types
 
-**Kind**
-Special Attack or Regular Attack
+**Kind** - Special Attack, Regular Attack, Or Booster
