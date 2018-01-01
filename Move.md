@@ -1,0 +1,1 @@
+A move is used by a FeneMon to do battle.  Moves can be offensive or defensive in nature.  Each move can have a base accuracy rating and a base power level.  The accuracy and power level of a move can be manipulated by many factors.
