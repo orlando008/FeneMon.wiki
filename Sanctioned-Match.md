@@ -1,0 +1,1 @@
+A Sanctioned Match is a FeneMon battle that occurs between two gyms.  It occurs on a weekly basis.
