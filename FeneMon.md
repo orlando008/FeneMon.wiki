@@ -5,7 +5,7 @@ Mons are spawned at level 1.  They have a random name and type.  They receive an
 Mons start off with a friendship rating of 0.  As they fight or perform other actions under the care of a fighter their friendship to that fighter will increase.  High friendship results in better battle performance.  Mons can be transferred from fighter to fighter at the player's discretion.  However, the friendship rating will decay for every day spent away from a fighter and friendship increases with the new fighter owner.
 
 Example:
-Mon 1 belongs to fighter 1 who has a strong speedy personality.
-Mon 2 belongs to fighter 2 who has a strong HP personality.
+Mon 1 belongs to fighter 1 who has a strong speedy personality (Smart or Arrogant Personality).
+Mon 2 belongs to fighter 2 who has a strong HP personality (Persistent or Stubborn Personality).
 Mon 1 may be inherently high in HP and so the player may wish to swap Mon 1 and 2 so that Mon 1 becomes even higher in HP as it levels up.  The player may do so, but any friendship built up between the mons and their original owner will decay.
 
