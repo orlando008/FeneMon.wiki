@@ -2,7 +2,7 @@ Fighters' behavior is heavily reliant on their personality.  There are several p
 
 Personality affects both the fighter's style during battle and how they affect the mons that they own.
 
-Personality is indicated by two words.  Some personality words indicate only a small positive effect, while some have a stronger positive effect which is offset by some negative effect.
+Personality is indicated by two words.  Some personality words indicate only a small positive effect, while some have a stronger positive effect which is offset by some negative effect.  A fighter can only have one personality word from each of the 6 stats.  For example, you cannot have a fighter be both persistent and stubborn.
 
 Personality words:
 
