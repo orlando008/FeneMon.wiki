@@ -1,0 +1,1 @@
+The National FeneMon League is a professional organization that runs an annual competition which determines the Champion.  Gyms across the world compete in weekly matches as part of this league.
