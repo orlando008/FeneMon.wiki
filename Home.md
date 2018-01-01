@@ -1,4 +1,4 @@
-FeneMon Manager
+FeneMon Manager (maybe call the game NFML 2k18?)
 
 The player owns one of 15 Gyms that exist in the World.
 
