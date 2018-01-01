@@ -1,1 +1,7 @@
 A move is used by a FeneMon to do battle.  Moves can be offensive or defensive in nature.  Each move can have a base accuracy rating and a base power level.  The accuracy and power level of a move can be manipulated by many factors.
+
+Moves also have a priority level of 1 or 2.
+Priority 1 moves will always execute before Priority 2 moves, regardless of mon speed.
+80% of all moves generated for a mon will be priority 2 moves.
+If a priority 1 move is generated, it's power level must be lowered to compensate for its extra speed.
+Power level and accuracy rating will be compensatory as well.  If a move is generated with 50% accuracy (the lowest possible accuracy rating), it's power level should be increased to compensate.
