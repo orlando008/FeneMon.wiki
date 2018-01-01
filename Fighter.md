@@ -1,1 +1,1 @@
-A fighter is somebody who trains and fights other fighters using his/her FeneMon.  Fighters fight in [Exhibition Matches](Exhibition Match) and Sanctioned Matches.
+A fighter is somebody who trains and fights other fighters using his/her FeneMon.  Fighters fight in [Exhibition Match](Exhibition Match) and Sanctioned Matches.
