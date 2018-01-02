@@ -1,1 +1,5 @@
 An exhibition match occurs on the days leading up to the Sanctioned Match.  Individual fighters can be sent to do 1 vs. 1 battles with any other fighter from a different gym.  Fighters earn experience for their mons this way in preparation of the Sanctioned Match.
+
+A fighter can either be set to battle on their home gym zone (and a random challenger is selected for them).  Or the fighter can be sent to a specific gym and gym zone to do battle.  Fighters who battle at the home gym will help boost ticket and concession sales for that day.  Fighters who do battle at an away gym receive higher levels of experience.
+
+Winning fights boosts the number and quality of fans of the gym.  Away match wins boost this faster than home match wins.
