@@ -10,7 +10,7 @@ Power level and accuracy rating will be compensatory as well.  If a move is gene
 
 **Accuracy Rating** - Between 50% and 100%
 
-**Power Level** - Between 10 and 100
+**Power Level** - Between 10 and 100 for Special Attack/Regular Attacks.  Between 1 and 2 for Booster of stats. 
 
 **Type** - One of the 15 types
 
