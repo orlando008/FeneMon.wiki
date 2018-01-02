@@ -14,3 +14,5 @@ All fans start off as casual fans.  As time passes some fans may upgrade to seri
 
 The level of fan determines how much they are willing to spend on tickets and merchandise, but has no affect on the amount they are willing to spend on concessions.
 
+Gym zones start off only able to accommodate a small number of fans.  Upgrades must be purchased to add additional seating.  Each gym zone can have as many upgrades as the gym owner can afford.
+
