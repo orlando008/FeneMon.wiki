@@ -13,7 +13,7 @@ A Sanctioned Match happens in this order:
 1. All home team fighters who did not have a challenger receive a small boost to SPD.
 1. Go to step 2.
 
-If at any point a fighter loses all of his FeneMon, he is removed from the playing field for the rest of the match.  The fighter who struck the killing blow may swap with another fighter at the end of the round.  Otherwise he is removed from the playing field.  Fighters who strike killing blows receive bonus experience.  All experience is rewarded at the conclusion of the match.  Experience is awarded to Mons who participated in the match.
+If at any point a fighter loses all of his FeneMon, he is removed from the playing field for the rest of the match.  The fighter who struck the killing blow may swap with another fighter at the end of the round.  Otherwise he is removed from the playing field.  Mons of fighters who strike killing blows receive bonus experience.  All experience is rewarded at the conclusion of the match.  Experience is awarded to Mons who participated in the match.
 
 Experience for both Mons is rewarded this way:
 * Participating in a battle. (+1)
