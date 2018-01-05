@@ -15,3 +15,8 @@ Power level and accuracy rating will be compensatory as well.  If a move is gene
 **Type** - One of the 15 types
 
 **Kind** - Special Attack, Regular Attack, Or Booster
+
+**Endurance Requirement** - Number between 1 and 5.  Endurance is consumed from Mon's endurance pool.  Endurance pool and regen rate determined by HP stat?  We're using this instead of PP.  Still not 100% sure how it should work.  In any event here's how the ER is rolled:
+1. Power Level Between 10-30 has a 90% chance to be 1, 10% chance to be 0.
+2. Power Level Between 31-80 has a 90% chance to be 2, 10% chance to be 1.
+3. Power Level Between 81-100 has a 90% chance to be 3, 10% chance to be 2.
